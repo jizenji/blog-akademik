@@ -12,7 +12,7 @@ a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
 .degree{font-size:18px;color:#dbe7f5;margin:0 0 4px}
 .affil{color:#b9cadd;margin:0 0 18px}
 .badges{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
-.badge-logo{position:absolute;left:50%;bottom:-32px;transform:translateX(-50%);z-index:2;width:70px;height:auto;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.photo-frame>img.badge-logo{position:absolute;right:-10px;bottom:-10px;left:auto;transform:none;z-index:3;width:58px;height:auto;max-width:34%;display:block;border:0;border-radius:0;background:transparent;pointer-events:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
 .badge .check{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;background:#22c55e;color:#fff;font-size:11px;font-weight:900;margin-right:6px;vertical-align:-3px}
 .badge{font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 12px;color:#fff;background:rgba(255,255,255,.10)}
 .actions{display:flex;gap:10px;flex-wrap:wrap}
@@ -51,8 +51,8 @@ footer .wrap{padding-top:28px;padding-bottom:34px}
 footer a{color:#f3d98b}
 @media(max-width:680px){
 .hero .wrap{flex-direction:column;text-align:center;padding-top:40px}
-.photo-frame{width:164px;height:164px;margin-bottom:38px}
-.badge-logo{width:64px;bottom:-28px}
+.photo-frame{width:164px;height:164px;margin-bottom:6px}
+.photo-frame>img.badge-logo{width:50px;right:-6px;bottom:-6px}
 .hero h1,.hero .hero-name{font-size:31px}
 .badges,.actions{justify-content:center}
 .grid{grid-template-columns:1fr}
