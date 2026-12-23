@@ -62,3 +62,31 @@ article h1{font-size:27px}
 }
 
 .back-row{margin:0 0 20px}.back-row.bottom{margin:24px 0 0}.btn.back{background:var(--navy);color:#fff;box-shadow:0 6px 18px rgba(18,38,63,.18)}
+
+/* Galeri riset kartu bergambar */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.research-card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(18,38,63,.10);display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.research-card:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(18,38,63,.16)}
+.research-card .card-img{display:block;line-height:0}
+.research-card .card-img img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.research-card .card-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.card-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.card-badges .tag{margin-bottom:0}
+.card-badges .journal{font-size:12px;font-weight:700;letter-spacing:.04em;color:#7c5a12;background:#fdf3d7;border:1px solid #ecd9a0;border-radius:999px;padding:4px 11px}
+.research-card h3{font-family:Georgia,serif;font-size:24px;line-height:1.35;margin:0 0 10px}
+.research-card h3 a{color:var(--navy)}
+.research-card .summary{color:var(--muted);margin:0 0 18px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.research-card .read-btn{margin-top:auto;align-self:flex-start;display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:15px;padding:10px 20px;border-radius:999px}
+.research-card .read-btn:hover{background:var(--teal);text-decoration:none}
+.gallery-note{margin-top:22px;text-align:center}
+.search-box{width:100%;font-size:16px;padding:13px 18px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);margin:0 0 24px;box-shadow:0 6px 22px rgba(18,38,63,.06)}
+.search-box:focus{outline:2px solid var(--teal);outline-offset:2px}
+.year-title{font-family:Georgia,serif;font-size:24px;color:var(--navy);margin:34px 0 16px}
+.article-hero{width:100%;height:auto;border-radius:14px;display:block;margin:0 0 24px}
+@media(max-width:680px){
+.gallery{grid-template-columns:1fr}
+.research-card h3{font-size:22px}
+.research-card .card-body{padding:20px}
+}
+article.research-card{padding:0}
+.research-card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:#e6f4f1;border-radius:999px;padding:4px 11px}
