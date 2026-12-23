@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Diagram temuan testimoni Wardah">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#12263f"/><stop offset=".62" stop-color="#1b3a5f"/><stop offset="1" stop-color="#0f766e"/>
+</linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="60" r="150" fill="#c9a24b" opacity=".16"/>
+<circle cx="60" cy="420" r="120" fill="#ffffff" opacity=".07"/>
+<text x="48" y="62" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#f3d98b">Apa yang Menggerakkan Pembelian?</text>
+<text x="48" y="94" font-family="system-ui,sans-serif" font-size="19" fill="#dbe7f5">100 perempuan pembeli Wardah di Bekasi</text>
+<!-- bars qualitative -->
+<g font-family="system-ui,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">
+<text x="48" y="158">Testimoni</text>
+<text x="48" y="228">Celebrity Endorsement</text>
+<text x="48" y="298">Media Sosial</text>
+</g>
+<rect x="48" y="170" width="430" height="26" rx="13" fill="#c9a24b"/>
+<rect x="48" y="240" width="400" height="26" rx="13" fill="#2dd4bf"/>
+<rect x="48" y="310" width="250" height="26" rx="13" fill="#94a3b8"/>
+<g font-family="system-ui,sans-serif" font-size="17" fill="#dbe7f5">
+<text x="492" y="190">lebih kuat</text>
+<text x="462" y="260">lebih kuat</text>
+<text x="312" y="330">berpengaruh</text>
+</g>
+<!-- arrow to decision -->
+<path d="M540 250 L610 250" stroke="#f3d98b" stroke-width="6" stroke-linecap="round"/>
+<path d="M600 232 L628 250 L600 268" fill="none" stroke="#f3d98b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+<rect x="632" y="196" width="132" height="108" rx="18" fill="#ffffff"/>
+<text x="698" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" font-weight="bold" fill="#12263f">Keputusan</text>
+<text x="698" y="268" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" font-weight="bold" fill="#12263f">Pembelian</text>
+</g>
+<text x="48" y="402" font-family="system-ui,sans-serif" font-size="17" fill="#b9cadd">Cerita pemakai dan figur tepercaya mengalahkan sekadar hadir di media sosial.</text>
+</svg>
