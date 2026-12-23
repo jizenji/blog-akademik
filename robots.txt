@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wirastomo.ruangdosen.my.id/sitemap.xml
+Sitemap: https://jizenji.ruangdosen.my.id/sitemap.xml
