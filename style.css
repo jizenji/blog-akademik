@@ -8,7 +8,7 @@ a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
 .photo-frame{flex:0 0 auto;width:190px;height:190px;border-radius:50%;padding:6px;background:linear-gradient(145deg,var(--gold),#f3d98b 55%,var(--gold));box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .photo-frame img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;border:4px solid #fff}
 .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f3d98b;font-weight:700}
-.hero h1{font-family:Georgia,serif;font-size:40px;line-height:1.2;margin:8px 0 6px}
+.hero h1,.hero .hero-name{font-family:Georgia,serif;font-size:40px;line-height:1.2;margin:8px 0 6px;font-weight:700}
 .degree{font-size:18px;color:#dbe7f5;margin:0 0 4px}
 .affil{color:#b9cadd;margin:0 0 18px}
 .badges{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
@@ -52,10 +52,12 @@ footer a{color:#f3d98b}
 @media(max-width:680px){
 .hero .wrap{flex-direction:column;text-align:center;padding-top:40px}
 .photo-frame{width:164px;height:164px}
-.hero h1{font-size:31px}
+.hero h1,.hero .hero-name{font-size:31px}
 .badges,.actions{justify-content:center}
 .grid{grid-template-columns:1fr}
 .focus{grid-template-columns:1fr 1fr}
 article{padding:24px}
 article h1{font-size:27px}
 }
+
+.back-row{margin:0 0 20px}.back-row.bottom{margin:24px 0 0}.btn.back{background:var(--navy);color:#fff;box-shadow:0 6px 18px rgba(18,38,63,.18)}
