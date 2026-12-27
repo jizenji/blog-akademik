@@ -90,3 +90,21 @@ article h1{font-size:27px}
 }
 article.research-card{padding:0}
 .research-card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:#e6f4f1;border-radius:999px;padding:4px 11px}
+
+/* Profil riset profesional, 27 Desember 2026 */
+.profile-card p{margin:0 0 14px;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.stats div{background:#eef6f3;border:1px solid #cfe4dc;border-radius:14px;padding:16px;text-align:center}
+.stats b{display:block;font-family:Georgia,serif;font-size:24px;color:var(--navy)}
+.stats span{font-size:14px;color:var(--muted)}
+.focus-detail div{text-align:left}
+.focus-detail b{display:block;font-size:17px;margin-bottom:6px}
+.focus-detail span{font-weight:400;color:var(--muted);font-size:15px;line-height:1.55}
+.roadmap{margin:24px 0 0;padding:0;list-style:none;counter-reset:langkah}
+.roadmap li{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 66px;margin-bottom:12px;color:var(--muted)}
+.roadmap li b{color:var(--navy)}
+.roadmap li::before{counter-increment:langkah;content:counter(langkah);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#f3d98b;font-weight:800;display:flex;align-items:center;justify-content:center}
+.team .card h3{font-size:20px}
+.contact-card p{margin:0 0 14px}
+.contact-card p:last-child{margin-bottom:0}
+@media(max-width:680px){.stats{grid-template-columns:1fr}.roadmap li{padding-left:60px}}
